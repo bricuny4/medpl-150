@@ -174,4 +174,15 @@ span.branch {
 /* Ending Style */
 p[id^="ending"] strong,
 .ending-text strong {
-  
+
+h1 {
+    text-align: center;
+    font-size: 3rem;
+    color: #a85d7d;
+}
+
+p {
+    text-align: center;
+    font-size: 1.2rem;
+}
+
